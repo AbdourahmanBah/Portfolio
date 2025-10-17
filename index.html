@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Abdourahman's Portfolio</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+            <nav class="navbar">
+                <h1 class="logo">Abdourahman Bah</h1>
+                <div class="menu-toggle" id="menu-toggle"></div>
+                <ul class="nav-links" id="nav-links">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About Me</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Contact">Contact</a></li>
+                </ul>
+        </nav>
+</header>
+<section id="Home" class="home">
+    <div class="inrto">
+        <img src="A.jpg" alt="Abdourahman Bah" class="profile-pic">
+        <h2>welcome to My Portfolio</h2>
+        <p>Hi, I'm Abdourahman Bah, a passionate web developer and designer. Explore my projects and get to know more about me!</p>
+    </div>
+</section>
+
+<section id="About" class="about">
+    <h2>About Me</h2>
+    <p>I am a dedicated web developer with a knack for creating beautiful and functional websites.
+         With a background in computer science, I have honed my skills in HTML, CSS, JavaScript, and various frameworks.
+          I love turning ideas into reality through code.</p>
+          <h3>skills</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Node.js</li>
+                <li>Python</li>
+                <li>java</li>
+</section>
+
+<section id="Projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+        <h3>
+            8085 microprocessor home Automation Module
+        </h3>
+        <P>
+            This project involves designing a home automation system using the 8085 microprocessor. The system allows users to control various home appliances remotely, enhancing convenience and energy efficiency.
+        </P>
+        <P>
+            <strong>Technologies:</strong> Assembly Language, Microprocessor 8085, Relay Modules
+        </P>
+        <a href="https://www.scribd.com/document/878522218/Home-Automation-Project-With-Appendices-1">View Project</a>
+    </div>
+
+    <div class="project-card">
+        <h3>
+            Personal Portfolio Website
+        </h3>
+        <P>
+            A personal portfolio website to showcase my skills, projects, and experience. The website is designed to be responsive and user-friendly, providing visitors with an engaging experience.
+        </P>
+        <P>
+            <strong>Technologies:</strong> HTML, CSS, JavaScript
+        </P>
+        <a href="#">View live</a>
+    </div>
+
+    <div class="project-card">
+        <h3>
+            Student Result Management System
+        </h3>
+        <P>
+            A web-based application that allows educational institutions to manage student results efficiently. 
+            The system includes features for entering, updating, and viewing student grades.</P>
+            <P>
+            <strong>Technologies:</strong> MYSQL, java, Python, Django, SQLite
+            </P>
+    </div>
+<section id="Contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>If you'd like to get in touch, feel free to reach out via email or connect with me on social media.</p>
+    <ul>
+        <li>Email: <a href="mailto: abdbah@gmail.com">abdourahman123bah@gmail.com</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/abdourahman-bah-123456789/">linkedin.com/in/abdourahman-bah</a></li>
+        <li>
+            GitHub: <a href="htttps://github.com/abdourahmanbah">github.com/abdourahmanbah</a>
+        </li>
+        <li> 
+            Twitter: <a href="https://twitter.com/abdourahman_bah">twitter.com/abdourahman_bah</a>
+        </li>
+        <li>
+            facebook: <a href="https://facebook.com/abdourahmanbah">facebook.comm/abdourahmanbah</a>
+        </li>
+    </ul>
+</section>
+
+<footer>
+    <p>&copy; 2025 Abdourahman Bah. All rights reserved.</p>
+</footer>
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navbar = document.querySelector('.navbar');
+
+    menuToggle.addEventListener('click', () => {
+        navbar.classList.toggle('active');
+    });
+</script>
+</body>
+</html>
